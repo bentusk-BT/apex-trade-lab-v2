@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-08-21",
-    "type": "daily",
-    "generated": "2026-08-24T21:52:25.600804",
-    "twitter": "\ud83d\udfe2 APEX TRADE LAB Daily Signal \u2014 2026-08-21\n\nRegime: STRONG UPTREND\nAction: Light long TQQQ (20%)\n\nTQQQ: 20% | SQQQ: 0% | Cash: 80%\nNDX: 29,309 | RSI: 50\n\nPaper trading simulation \u2014 not financial advice.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
-    "facebook": "\u26a1 APEX TRADE LAB \u2014 Daily Signal Update\n\ud83d\udcc5 2026-08-21\n\n\ud83d\udfe2 Market Regime: STRONG UPTREND\n\ud83d\udcca Action: Light long TQQQ (20%)\n\nPortfolio Allocation:\n  \u2022 TQQQ (3x Long): 20%\n  \u2022 SQQQ (3x Short): 0%\n  \u2022 Cash: 80%\n\nNDX closed at 29,309 | RSI: 50\n\nThis is a paper trading simulation for educational purposes.\nFull dashboard: [link in bio]\n\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
-    "telegram": "\u26a1 <b>APEX TRADE LAB</b> \u2014 2026-08-21\n\n\ud83d\udfe2 <b>STRONG UPTREND</b>\nAction: Light long TQQQ (20%)\n\nTQQQ: 20% | SQQQ: 0% | Cash: 80%\nNDX: 29,309 | RSI: 50\n\n<i>Paper trading only \u2014 not advice.</i>",
-    "discord": "\ud83d\udfe2 APEX TRADE LAB Daily Signal \u2014 2026-08-21\n\nRegime: STRONG UPTREND\nAction: Light long TQQQ (20%)\n\nTQQQ: 20% | SQQQ: 0% | Cash: 80%\nNDX: 29,309 | RSI: 50\n\nPaper trading simulation \u2014 not financial advice.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading"
-  },
-  {
     "date": "2026-08-24",
     "type": "daily",
     "generated": "2026-08-25T21:51:22.243106",
@@ -808,5 +799,14 @@
     "facebook": "\ud83d\udcc8 APEX TRADE LAB \u2014 Monthly Performance Report\n\nHere is how the 7-strategy TQQQ/SQQQ system performed:\n\n\ud83d\udcb0 Portfolio: $101,132\n\ud83d\udcca Total Return: +1.1%\n\ud83d\udcc8 CAGR: +1.2%\n\u2696\ufe0f Sharpe Ratio: 0.78\n\ud83d\udcc9 Max Drawdown: -9.2%\n\ud83c\udfaf Win Rate: 43%\n\ud83d\udd04 Total Trades: 103\n\nThe system runs autonomously \u2014 making one decision at market close each day.\n\nThis is a paper trading simulation for learning systematic trading.\nFull dashboard: [link in bio]\n\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
     "telegram": "\ud83d\udcca APEX TRADE LAB \u2014 Monthly Report\n2026-12-01\n\nTotal Return: +1.1%\nCAGR: +1.2%\nSharpe: 0.78\nMax DD: -9.2%\nWin Rate: 43%\nPortfolio: $101,132\n\nFull report + live dashboard: [link]\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
     "discord": "\ud83d\udcca APEX TRADE LAB \u2014 Monthly Report\n2026-12-01\n\nTotal Return: +1.1%\nCAGR: +1.2%\nSharpe: 0.78\nMax DD: -9.2%\nWin Rate: 43%\nPortfolio: $101,132\n\nFull report + live dashboard: [link]\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading"
+  },
+  {
+    "date": "2026-12-01",
+    "type": "daily",
+    "generated": "2026-12-02T16:55:00.638593",
+    "twitter": "\ud83d\udd34 APEX TRADE LAB Daily Signal \u2014 2026-12-01\n\nRegime: DOWNTREND\nAction: Light long TQQQ (10%)\n\nTQQQ: 10% | SQQQ: 0% | Cash: 90%\nNDX: 27,524 | RSI: 50\n\nPaper trading simulation \u2014 not financial advice.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
+    "facebook": "\u26a1 APEX TRADE LAB \u2014 Daily Signal Update\n\ud83d\udcc5 2026-12-01\n\n\ud83d\udd34 Market Regime: DOWNTREND\n\ud83d\udcca Action: Light long TQQQ (10%)\n\nPortfolio Allocation:\n  \u2022 TQQQ (3x Long): 10%\n  \u2022 SQQQ (3x Short): 0%\n  \u2022 Cash: 90%\n\nNDX closed at 27,524 | RSI: 50\n\nThis is a paper trading simulation for educational purposes.\nFull dashboard: [link in bio]\n\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
+    "telegram": "\u26a1 <b>APEX TRADE LAB</b> \u2014 2026-12-01\n\n\ud83d\udd34 <b>DOWNTREND</b>\nAction: Light long TQQQ (10%)\n\nTQQQ: 10% | SQQQ: 0% | Cash: 90%\nNDX: 27,524 | RSI: 50\n\n<i>Paper trading only \u2014 not advice.</i>",
+    "discord": "\ud83d\udd34 APEX TRADE LAB Daily Signal \u2014 2026-12-01\n\nRegime: DOWNTREND\nAction: Light long TQQQ (10%)\n\nTQQQ: 10% | SQQQ: 0% | Cash: 90%\nNDX: 27,524 | RSI: 50\n\nPaper trading simulation \u2014 not financial advice.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading"
   }
 ]
