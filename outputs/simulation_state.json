@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-05T02:58:23.717879",
-  "cash": 87625.49823818219,
+  "last_updated": "2026-12-08T07:11:17.519610",
+  "cash": 80599.46494910217,
   "starting_capital": 100000,
-  "total_equity": 101199.24224534402,
+  "total_equity": 102068.23501349955,
   "positions": {
     "SQQQ": {
-      "shares": 311.31160984097755,
-      "avg_price": 43.60179183197021,
-      "current_price": 43.60179183197021,
+      "shares": 462.75698809905606,
+      "avg_price": 44.51532408157246,
+      "current_price": 46.393183931350706,
       "entry_date": "2026-12-04"
     }
   },
@@ -4457,6 +4457,25 @@
       "regime": "DOWNTREND",
       "active_strategies": "MR Long 3 (SMA250 Bounce), Momentum Short 1 (Breakdown), Momentum Short 2 (Failed Bounce)",
       "strategy_details": "MR Long 3 (SMA250 Bounce): MR Long 3: near SMA250 but no reversal candle; Momentum Short 1 (Breakdown): Mom Short 1: below SMA250 (-2.6%), maintaining short; Momentum Short 2 (Failed Bounce): Mom Short 2: failed bounce below SMA20 in downtrend"
+    },
+    {
+      "date": "2026-12-07",
+      "equity": 102068.24,
+      "cash": 80599.46,
+      "tqqq_value": 0.0,
+      "sqqq_value": 21468.77,
+      "tqqq_alloc": 0,
+      "sqqq_alloc": 21.0,
+      "cash_alloc": 79.0,
+      "ndx_close": 26454.18,
+      "sma20": 27088.39,
+      "sma250": 27607.02,
+      "ext_sma20": -2.34,
+      "ext_sma250": -4.18,
+      "rsi": 42.4,
+      "regime": "DOWNTREND",
+      "active_strategies": "Momentum Short 1 (Breakdown), Momentum Short 2 (Failed Bounce)",
+      "strategy_details": "Momentum Short 1 (Breakdown): Mom Short 1: below SMA250 (-4.2%), maintaining short; Momentum Short 2 (Failed Bounce): Mom Short 2: failed bounce below SMA20 in downtrend"
     }
   ],
   "trade_log": [
@@ -6706,22 +6725,30 @@
       "ndx_vs_sma250": "-2.6%",
       "rsi": 45.2,
       "execution_timing": "D+1 open (decision 10min before close)"
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "SQQQ",
+      "action": "BUY",
+      "trade_type": "ADD",
+      "shares": 151.4454,
+      "price": 46.39,
+      "value": 7026.03,
+      "realized_pnl": 0.0,
+      "equity_after": 102068.24,
+      "allocation_after_pct": 21.0,
+      "hold_days": 0,
+      "strategy": "Momentum Short 1 (Breakdown) + Momentum Short 2 (Failed Bounce)",
+      "reasoning": "Mom Short 1: below SMA250 (-4.2%), maintaining short | Mom Short 2: failed bounce below SMA20 in downtrend",
+      "regime": "DOWNTREND",
+      "ndx_close": 26454.18,
+      "ndx_vs_sma20": "-2.3%",
+      "ndx_vs_sma250": "-4.2%",
+      "rsi": 42.4,
+      "execution_timing": "D+1 open (decision 10min before close)"
     }
   ],
   "signal_log": [
-    {
-      "date": "2026-02-20",
-      "tqqq_weight": 0.3778,
-      "sqqq_weight": 0,
-      "cash_weight": 0.6222,
-      "regime": "STRONG UPTREND",
-      "ndx_close": 25012.62,
-      "ext_sma20": -0.89,
-      "ext_sma250": 8.38,
-      "rsi": 47.0,
-      "active_strategies": "MR Long 1 (SMA20 Pullback)",
-      "strategy_details": "MR Long 1 (SMA20 Pullback): MR Long 1: pullback to SMA20, ext=-0.9%"
-    },
     {
       "date": "2026-02-23",
       "tqqq_weight": 0.08,
@@ -9308,6 +9335,19 @@
       "rsi": 45.2,
       "active_strategies": "MR Long 3 (SMA250 Bounce), Momentum Short 1 (Breakdown), Momentum Short 2 (Failed Bounce)",
       "strategy_details": "MR Long 3 (SMA250 Bounce): MR Long 3: near SMA250 but no reversal candle; Momentum Short 1 (Breakdown): Mom Short 1: below SMA250 (-2.6%), maintaining short; Momentum Short 2 (Failed Bounce): Mom Short 2: failed bounce below SMA20 in downtrend"
+    },
+    {
+      "date": "2026-12-07",
+      "tqqq_weight": 0,
+      "sqqq_weight": 0.21,
+      "cash_weight": 0.79,
+      "regime": "DOWNTREND",
+      "ndx_close": 26454.18,
+      "ext_sma20": -2.34,
+      "ext_sma250": -4.18,
+      "rsi": 42.4,
+      "active_strategies": "Momentum Short 1 (Breakdown), Momentum Short 2 (Failed Bounce)",
+      "strategy_details": "Momentum Short 1 (Breakdown): Mom Short 1: below SMA250 (-4.2%), maintaining short; Momentum Short 2 (Failed Bounce): Mom Short 2: failed bounce below SMA20 in downtrend"
     }
   ],
   "regime_history": [
