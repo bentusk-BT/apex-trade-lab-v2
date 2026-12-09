@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-08T07:11:17.519610",
-  "cash": 80599.46494910217,
+  "last_updated": "2026-12-09T05:58:30.194619",
+  "cash": 92935.75922280767,
   "starting_capital": 100000,
-  "total_equity": 102068.23501349955,
+  "total_equity": 102093.03059205328,
   "positions": {
     "SQQQ": {
-      "shares": 462.75698809905606,
+      "shares": 197.15627404183402,
       "avg_price": 44.51532408157246,
-      "current_price": 46.393183931350706,
+      "current_price": 46.446766220092776,
       "entry_date": "2026-12-04"
     }
   },
@@ -4476,6 +4476,25 @@
       "regime": "DOWNTREND",
       "active_strategies": "Momentum Short 1 (Breakdown), Momentum Short 2 (Failed Bounce)",
       "strategy_details": "Momentum Short 1 (Breakdown): Mom Short 1: below SMA250 (-4.2%), maintaining short; Momentum Short 2 (Failed Bounce): Mom Short 2: failed bounce below SMA20 in downtrend"
+    },
+    {
+      "date": "2026-12-08",
+      "equity": 102093.03,
+      "cash": 92935.76,
+      "tqqq_value": 0.0,
+      "sqqq_value": 9157.27,
+      "tqqq_alloc": 0,
+      "sqqq_alloc": 9.0,
+      "cash_alloc": 91.0,
+      "ndx_close": 26691.38,
+      "sma20": 27027.57,
+      "sma250": 27611.11,
+      "ext_sma20": -1.24,
+      "ext_sma250": -3.33,
+      "rsi": 44.4,
+      "regime": "DOWNTREND",
+      "active_strategies": "Momentum Short 1 (Breakdown)",
+      "strategy_details": "Momentum Short 1 (Breakdown): Mom Short 1: below SMA250 (-3.3%), maintaining short"
     }
   ],
   "trade_log": [
@@ -6746,22 +6765,30 @@
       "ndx_vs_sma250": "-4.2%",
       "rsi": 42.4,
       "execution_timing": "D+1 open (decision 10min before close)"
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "SQQQ",
+      "action": "SELL",
+      "trade_type": "REDUCE",
+      "shares": 265.6007,
+      "price": 46.45,
+      "value": 12336.29,
+      "realized_pnl": 512.99,
+      "equity_after": 102093.03,
+      "allocation_after_pct": 9.0,
+      "hold_days": 0,
+      "strategy": "Momentum Short 1 (Breakdown)",
+      "reasoning": "Mom Short 1: below SMA250 (-3.3%), maintaining short",
+      "regime": "DOWNTREND",
+      "ndx_close": 26691.38,
+      "ndx_vs_sma20": "-1.2%",
+      "ndx_vs_sma250": "-3.3%",
+      "rsi": 44.4,
+      "execution_timing": "D+1 open (decision 10min before close)"
     }
   ],
   "signal_log": [
-    {
-      "date": "2026-02-23",
-      "tqqq_weight": 0.08,
-      "sqqq_weight": 0,
-      "cash_weight": 0.92,
-      "regime": "STRONG UPTREND",
-      "ndx_close": 24708.94,
-      "ext_sma20": -1.92,
-      "ext_sma250": 7.0,
-      "rsi": 42.2,
-      "active_strategies": "MR Long 2 (Deep Pullback)",
-      "strategy_details": "MR Long 2 (Deep Pullback): MR Long 2: recovering below middle BB, ext=-1.9%"
-    },
     {
       "date": "2026-02-24",
       "tqqq_weight": 0.3417,
@@ -9348,6 +9375,19 @@
       "rsi": 42.4,
       "active_strategies": "Momentum Short 1 (Breakdown), Momentum Short 2 (Failed Bounce)",
       "strategy_details": "Momentum Short 1 (Breakdown): Mom Short 1: below SMA250 (-4.2%), maintaining short; Momentum Short 2 (Failed Bounce): Mom Short 2: failed bounce below SMA20 in downtrend"
+    },
+    {
+      "date": "2026-12-08",
+      "tqqq_weight": 0,
+      "sqqq_weight": 0.09,
+      "cash_weight": 0.91,
+      "regime": "DOWNTREND",
+      "ndx_close": 26691.38,
+      "ext_sma20": -1.24,
+      "ext_sma250": -3.33,
+      "rsi": 44.4,
+      "active_strategies": "Momentum Short 1 (Breakdown)",
+      "strategy_details": "Momentum Short 1 (Breakdown): Mom Short 1: below SMA250 (-3.3%), maintaining short"
     }
   ],
   "regime_history": [
