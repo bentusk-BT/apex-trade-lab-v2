@@ -1,5 +1,4 @@
 date,tqqq_weight,sqqq_weight,cash_weight,regime,ndx_close,ext_sma20,ext_sma250,rsi,active_strategies,strategy_details
-2026-02-25,0.195,0.0,0.805,STRONG UPTREND,25329.04,0.81,9.53,53.2,"Momentum Long, MR Long 1 (SMA20 Pullback)","Momentum Long: Momentum: holding above SMA20, reduced size; MR Long 1 (SMA20 Pullback): MR Long 1: pullback to SMA20, ext=0.8%"
 2026-02-26,0.2327,0.0,0.7673,STRONG UPTREND,25034.37,-0.16,8.17,48.3,MR Long 1 (SMA20 Pullback),"MR Long 1 (SMA20 Pullback): MR Long 1: pullback to SMA20, ext=-0.2%"
 2026-02-27,0.2552,0.0,0.7448,STRONG UPTREND,24960.04,-0.28,7.78,47.2,MR Long 1 (SMA20 Pullback),"MR Long 1 (SMA20 Pullback): MR Long 1: pullback to SMA20, ext=-0.3%"
 2026-03-02,0.2068,0.0,0.7932,STRONG UPTREND,24992.6,-0.03,7.83,47.8,MR Long 1 (SMA20 Pullback),"MR Long 1 (SMA20 Pullback): MR Long 1: pullback to SMA20, ext=-0.0%"
@@ -200,3 +199,4 @@ date,tqqq_weight,sqqq_weight,cash_weight,regime,ndx_close,ext_sma20,ext_sma250,r
 2026-12-08,0.0,0.09,0.91,DOWNTREND,26691.38,-1.24,-3.33,44.4,Momentum Short 1 (Breakdown),"Momentum Short 1 (Breakdown): Mom Short 1: below SMA250 (-3.3%), maintaining short"
 2026-12-09,0.06,0.0,0.94,DOWNTREND,26852.44,-0.48,-2.76,45.8,"MR Long 3 (SMA250 Bounce), Momentum Short 1 (Breakdown)","MR Long 3 (SMA250 Bounce): MR Long 3: bounce near SMA250, ext250=-2.8%; Momentum Short 1 (Breakdown): Mom Short 1: below SMA250 (-2.8%), maintaining short"
 2026-12-10,0.0,0.09,0.91,STRONG DOWNTREND,25980.12,-3.29,-5.93,39.9,Momentum Short 1 (Breakdown),"Momentum Short 1 (Breakdown): Mom Short 1: below SMA250 (-5.9%), maintaining short"
+2026-12-11,0.0,0.09,0.91,DOWNTREND,26312.85,-1.69,-4.74,42.9,Momentum Short 1 (Breakdown),"Momentum Short 1 (Breakdown): Mom Short 1: below SMA250 (-4.7%), maintaining short"

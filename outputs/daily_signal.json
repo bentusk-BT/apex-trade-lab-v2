@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-10",
-  "generated_utc": "2026-12-11T10:59:38.595912",
-  "regime": "STRONG DOWNTREND",
+  "date": "2026-12-11",
+  "generated_utc": "2026-12-12T11:17:58.214440",
+  "regime": "DOWNTREND",
   "tqqq_pct": 0,
   "sqqq_pct": 9.0,
   "cash_pct": 91.0,
   "active_strategies": [
     "Momentum Short 1 (Breakdown)"
   ],
-  "reason": "Momentum Short 1 (Breakdown): Mom Short 1: below SMA250 (-5.9%), maintaining short",
-  "ndx_close": 25980.12,
-  "ndx_vs_sma20_pct": -3.29,
-  "ndx_vs_sma250_pct": -5.93,
-  "rsi": 39.9,
-  "equity": 102062.68,
+  "reason": "Momentum Short 1 (Breakdown): Mom Short 1: below SMA250 (-4.7%), maintaining short",
+  "ndx_close": 26312.85,
+  "ndx_vs_sma20_pct": -1.69,
+  "ndx_vs_sma250_pct": -4.74,
+  "rsi": 42.9,
+  "equity": 102279.14,
   "action": "Light short via SQQQ (9%)"
 }
