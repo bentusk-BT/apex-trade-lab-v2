@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-15T15:32:45.590645",
+  "last_updated": "2026-12-16T09:33:21.470008",
   "cash": 92912.83379181966,
   "starting_capital": 100000,
-  "total_equity": 102658.05945566166,
+  "total_equity": NaN,
   "positions": {
     "SQQQ": {
       "shares": 197.35166976605245,
       "avg_price": 46.36317015266418,
-      "current_price": 49.380001068115234,
+      "current_price": NaN,
       "entry_date": "2026-12-10"
     }
   },
@@ -4571,6 +4571,25 @@
       "regime": "STRONG DOWNTREND",
       "active_strategies": "Momentum Short 1 (Breakdown)",
       "strategy_details": "Momentum Short 1 (Breakdown): Mom Short 1: below SMA250 (-6.1%), maintaining short"
+    },
+    {
+      "date": "2026-12-15",
+      "equity": NaN,
+      "cash": 92912.83,
+      "tqqq_value": 0.0,
+      "sqqq_value": NaN,
+      "tqqq_alloc": 0,
+      "sqqq_alloc": 4.5,
+      "cash_alloc": 95.5,
+      "ndx_close": NaN,
+      "sma20": null,
+      "sma250": null,
+      "ext_sma20": NaN,
+      "ext_sma250": NaN,
+      "rsi": 40.6,
+      "regime": "STRONG DOWNTREND",
+      "active_strategies": "Momentum Short 1 (Breakdown)",
+      "strategy_details": "Momentum Short 1 (Breakdown): Mom Short 1: just below SMA250 (nan%), light short"
     }
   ],
   "trade_log": [
@@ -6949,19 +6968,6 @@
     }
   ],
   "signal_log": [
-    {
-      "date": "2026-03-02",
-      "tqqq_weight": 0.2068,
-      "sqqq_weight": 0,
-      "cash_weight": 0.7932,
-      "regime": "STRONG UPTREND",
-      "ndx_close": 24992.6,
-      "ext_sma20": -0.03,
-      "ext_sma250": 7.83,
-      "rsi": 47.8,
-      "active_strategies": "MR Long 1 (SMA20 Pullback)",
-      "strategy_details": "MR Long 1 (SMA20 Pullback): MR Long 1: pullback to SMA20, ext=-0.0%"
-    },
     {
       "date": "2026-03-03",
       "tqqq_weight": 0.3845,
@@ -9548,6 +9554,19 @@
       "rsi": 40.6,
       "active_strategies": "Momentum Short 1 (Breakdown)",
       "strategy_details": "Momentum Short 1 (Breakdown): Mom Short 1: below SMA250 (-6.1%), maintaining short"
+    },
+    {
+      "date": "2026-12-15",
+      "tqqq_weight": 0,
+      "sqqq_weight": 0.045,
+      "cash_weight": 0.955,
+      "regime": "STRONG DOWNTREND",
+      "ndx_close": NaN,
+      "ext_sma20": NaN,
+      "ext_sma250": NaN,
+      "rsi": 40.6,
+      "active_strategies": "Momentum Short 1 (Breakdown)",
+      "strategy_details": "Momentum Short 1 (Breakdown): Mom Short 1: just below SMA250 (nan%), light short"
     }
   ],
   "regime_history": [
