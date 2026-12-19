@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-09-09",
-    "type": "daily",
-    "generated": "2026-09-10T23:18:21.272475",
-    "twitter": "\ud83d\udfe2 APEX TRADE LAB Daily Signal \u2014 2026-09-09\n\nRegime: STRONG UPTREND\nAction: Light long TQQQ (24%)\n\nTQQQ: 24% | SQQQ: 0% | Cash: 76%\nNDX: 29,422 | RSI: 51\n\nPaper trading simulation \u2014 not financial advice.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
-    "facebook": "\u26a1 APEX TRADE LAB \u2014 Daily Signal Update\n\ud83d\udcc5 2026-09-09\n\n\ud83d\udfe2 Market Regime: STRONG UPTREND\n\ud83d\udcca Action: Light long TQQQ (24%)\n\nPortfolio Allocation:\n  \u2022 TQQQ (3x Long): 24%\n  \u2022 SQQQ (3x Short): 0%\n  \u2022 Cash: 76%\n\nNDX closed at 29,422 | RSI: 51\n\nThis is a paper trading simulation for educational purposes.\nFull dashboard: [link in bio]\n\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
-    "telegram": "\u26a1 <b>APEX TRADE LAB</b> \u2014 2026-09-09\n\n\ud83d\udfe2 <b>STRONG UPTREND</b>\nAction: Light long TQQQ (24%)\n\nTQQQ: 24% | SQQQ: 0% | Cash: 76%\nNDX: 29,422 | RSI: 51\n\n<i>Paper trading only \u2014 not advice.</i>",
-    "discord": "\ud83d\udfe2 APEX TRADE LAB Daily Signal \u2014 2026-09-09\n\nRegime: STRONG UPTREND\nAction: Light long TQQQ (24%)\n\nTQQQ: 24% | SQQQ: 0% | Cash: 76%\nNDX: 29,422 | RSI: 51\n\nPaper trading simulation \u2014 not financial advice.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading"
-  },
-  {
     "date": "2026-09-10",
     "type": "daily",
     "generated": "2026-09-11T23:25:51.909688",
@@ -808,5 +799,14 @@
     "facebook": "\ud83d\udcca APEX TRADE LAB \u2014 Weekly Performance Report\nWeek ending 2026-12-18\n\n\ud83d\udcc9 This Week: $-482 (-0.5%)\n\ud83d\udcb0 Portfolio Value: $101,797\n\ud83d\udcc8 Total Return: +1.8%\n\ud83d\udd04 Trades Executed: 2\n\nThe system traded conservatively this week.\n\nFull analysis: [link in bio]\n\nPaper trading simulation \u2014 educational purposes only.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
     "telegram": "\ud83d\udcc9 APEX TRADE LAB \u2014 Weekly P&L\nWeek ending 2026-12-18\n\nWeekly: $-482 (-0.5%)\nTotal Return: +1.8%\nPortfolio: $101,797\nTrades this week: 2\n\nPaper trading sim \u2014 not advice.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
     "discord": "\ud83d\udcc9 APEX TRADE LAB \u2014 Weekly P&L\nWeek ending 2026-12-18\n\nWeekly: $-482 (-0.5%)\nTotal Return: +1.8%\nPortfolio: $101,797\nTrades this week: 2\n\nPaper trading sim \u2014 not advice.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "daily",
+    "generated": "2026-12-19T00:46:38.277913",
+    "twitter": "\ud83d\udfe2 APEX TRADE LAB Daily Signal \u2014 2026-12-18\n\nRegime: UPTREND\nAction: Light long TQQQ (18%)\n\nTQQQ: 18% | SQQQ: 0% | Cash: 82%\nNDX: 27,827 | RSI: 56\n\nPaper trading simulation \u2014 not financial advice.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
+    "facebook": "\u26a1 APEX TRADE LAB \u2014 Daily Signal Update\n\ud83d\udcc5 2026-12-18\n\n\ud83d\udfe2 Market Regime: UPTREND\n\ud83d\udcca Action: Light long TQQQ (18%)\n\nPortfolio Allocation:\n  \u2022 TQQQ (3x Long): 18%\n  \u2022 SQQQ (3x Short): 0%\n  \u2022 Cash: 82%\n\nNDX closed at 27,827 | RSI: 56\n\nThis is a paper trading simulation for educational purposes.\nFull dashboard: [link in bio]\n\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
+    "telegram": "\u26a1 <b>APEX TRADE LAB</b> \u2014 2026-12-18\n\n\ud83d\udfe2 <b>UPTREND</b>\nAction: Light long TQQQ (18%)\n\nTQQQ: 18% | SQQQ: 0% | Cash: 82%\nNDX: 27,827 | RSI: 56\n\n<i>Paper trading only \u2014 not advice.</i>",
+    "discord": "\ud83d\udfe2 APEX TRADE LAB Daily Signal \u2014 2026-12-18\n\nRegime: UPTREND\nAction: Light long TQQQ (18%)\n\nTQQQ: 18% | SQQQ: 0% | Cash: 82%\nNDX: 27,827 | RSI: 56\n\nPaper trading simulation \u2014 not financial advice.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading"
   }
 ]
