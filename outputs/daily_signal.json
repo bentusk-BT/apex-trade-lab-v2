@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-18",
-  "generated_utc": "2026-12-19T00:46:38.277696",
+  "date": "2026-12-21",
+  "generated_utc": "2026-12-22T02:47:16.565363",
   "regime": "UPTREND",
-  "tqqq_pct": 18.5,
+  "tqqq_pct": 11.0,
   "sqqq_pct": 0.0,
-  "cash_pct": 81.5,
+  "cash_pct": 89.0,
   "active_strategies": [
     "Momentum Long",
     "MR Long 3 (SMA250 Bounce)",
     "MR Short (Overextension)"
   ],
-  "reason": "Momentum Long: Momentum: holding above SMA20, reduced size; MR Long 3 (SMA250 Bounce): MR Long 3: bounce near SMA250, ext250=0.6%; MR Short (Overextension): MR Short: overextended 4.5% but not above upper BB",
-  "ndx_close": 27826.76,
-  "ndx_vs_sma20_pct": 4.48,
-  "ndx_vs_sma250_pct": 0.63,
-  "rsi": 56.0,
-  "equity": 102444.16,
-  "action": "Light long TQQQ (18%)"
+  "reason": "Momentum Long: Momentum: holding above SMA20, reduced size; MR Long 3 (SMA250 Bounce): MR Long 3: near SMA250 but no reversal candle; MR Short (Overextension): MR Short: overextended 4.2% but not above upper BB",
+  "ndx_close": 27897.92,
+  "ndx_vs_sma20_pct": 4.18,
+  "ndx_vs_sma250_pct": 0.85,
+  "rsi": 56.5,
+  "equity": 103836.36,
+  "action": "Light long TQQQ (11%)"
 }
