@@ -1,15 +1,6 @@
 [
   {
     "date": "2026-09-11",
-    "type": "weekly",
-    "generated": "2026-09-11T23:25:51.909715",
-    "twitter": "\ud83d\udcc9 APEX TRADE LAB \u2014 Weekly P&L\nWeek ending 2026-09-11\n\nWeekly: $-398 (-0.4%)\nTotal Return: +8.6%\nPortfolio: $108,595\nTrades this week: 2\n\nPaper trading sim \u2014 not advice.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
-    "facebook": "\ud83d\udcca APEX TRADE LAB \u2014 Weekly Performance Report\nWeek ending 2026-09-11\n\n\ud83d\udcc9 This Week: $-398 (-0.4%)\n\ud83d\udcb0 Portfolio Value: $108,595\n\ud83d\udcc8 Total Return: +8.6%\n\ud83d\udd04 Trades Executed: 2\n\nThe system traded conservatively this week.\n\nFull analysis: [link in bio]\n\nPaper trading simulation \u2014 educational purposes only.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
-    "telegram": "\ud83d\udcc9 APEX TRADE LAB \u2014 Weekly P&L\nWeek ending 2026-09-11\n\nWeekly: $-398 (-0.4%)\nTotal Return: +8.6%\nPortfolio: $108,595\nTrades this week: 2\n\nPaper trading sim \u2014 not advice.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
-    "discord": "\ud83d\udcc9 APEX TRADE LAB \u2014 Weekly P&L\nWeek ending 2026-09-11\n\nWeekly: $-398 (-0.4%)\nTotal Return: +8.6%\nPortfolio: $108,595\nTrades this week: 2\n\nPaper trading sim \u2014 not advice.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading"
-  },
-  {
-    "date": "2026-09-11",
     "type": "daily",
     "generated": "2026-09-14T23:55:18.785942",
     "twitter": "\ud83d\udfe2 APEX TRADE LAB Daily Signal \u2014 2026-09-11\n\nRegime: STRONG UPTREND\nAction: Light long TQQQ (23%)\n\nTQQQ: 23% | SQQQ: 0% | Cash: 77%\nNDX: 29,368 | RSI: 51\n\nPaper trading simulation \u2014 not financial advice.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
@@ -808,5 +799,14 @@
     "facebook": "\u26a1 APEX TRADE LAB \u2014 Daily Signal Update\n\ud83d\udcc5 2026-12-21\n\n\ud83d\udfe2 Market Regime: UPTREND\n\ud83d\udcca Action: Light long TQQQ (11%)\n\nPortfolio Allocation:\n  \u2022 TQQQ (3x Long): 11%\n  \u2022 SQQQ (3x Short): 0%\n  \u2022 Cash: 89%\n\nNDX closed at 27,898 | RSI: 56\n\nThis is a paper trading simulation for educational purposes.\nFull dashboard: [link in bio]\n\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
     "telegram": "\u26a1 <b>APEX TRADE LAB</b> \u2014 2026-12-21\n\n\ud83d\udfe2 <b>UPTREND</b>\nAction: Light long TQQQ (11%)\n\nTQQQ: 11% | SQQQ: 0% | Cash: 89%\nNDX: 27,898 | RSI: 56\n\n<i>Paper trading only \u2014 not advice.</i>",
     "discord": "\ud83d\udfe2 APEX TRADE LAB Daily Signal \u2014 2026-12-21\n\nRegime: UPTREND\nAction: Light long TQQQ (11%)\n\nTQQQ: 11% | SQQQ: 0% | Cash: 89%\nNDX: 27,898 | RSI: 56\n\nPaper trading simulation \u2014 not financial advice.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "daily",
+    "generated": "2026-12-23T01:32:02.229047",
+    "twitter": "\ud83d\udd34 APEX TRADE LAB Daily Signal \u2014 2026-12-22\n\nRegime: DOWNTREND\nAction: Light long TQQQ (10%)\n\nTQQQ: 10% | SQQQ: 0% | Cash: 90%\nNDX: 27,528 | RSI: 53\n\nPaper trading simulation \u2014 not financial advice.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
+    "facebook": "\u26a1 APEX TRADE LAB \u2014 Daily Signal Update\n\ud83d\udcc5 2026-12-22\n\n\ud83d\udd34 Market Regime: DOWNTREND\n\ud83d\udcca Action: Light long TQQQ (10%)\n\nPortfolio Allocation:\n  \u2022 TQQQ (3x Long): 10%\n  \u2022 SQQQ (3x Short): 0%\n  \u2022 Cash: 90%\n\nNDX closed at 27,528 | RSI: 53\n\nThis is a paper trading simulation for educational purposes.\nFull dashboard: [link in bio]\n\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading",
+    "telegram": "\u26a1 <b>APEX TRADE LAB</b> \u2014 2026-12-22\n\n\ud83d\udd34 <b>DOWNTREND</b>\nAction: Light long TQQQ (10%)\n\nTQQQ: 10% | SQQQ: 0% | Cash: 90%\nNDX: 27,528 | RSI: 53\n\n<i>Paper trading only \u2014 not advice.</i>",
+    "discord": "\ud83d\udd34 APEX TRADE LAB Daily Signal \u2014 2026-12-22\n\nRegime: DOWNTREND\nAction: Light long TQQQ (10%)\n\nTQQQ: 10% | SQQQ: 0% | Cash: 90%\nNDX: 27,528 | RSI: 53\n\nPaper trading simulation \u2014 not financial advice.\n#TQQQ #SQQQ #AlgoTrading #SystematicTrading #PaperTrading"
   }
 ]
