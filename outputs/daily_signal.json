@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-22",
-  "generated_utc": "2026-12-23T01:32:02.228807",
-  "regime": "DOWNTREND",
-  "tqqq_pct": 10.5,
-  "sqqq_pct": 0.0,
-  "cash_pct": 89.5,
+  "date": "2026-12-23",
+  "generated_utc": "2026-12-24T01:38:54.301691",
+  "regime": "UPTREND",
+  "tqqq_pct": 22.5,
+  "sqqq_pct": 0,
+  "cash_pct": 77.5,
   "active_strategies": [
-    "MR Long 3 (SMA250 Bounce)",
-    "Momentum Short 1 (Breakdown)"
+    "Momentum Long",
+    "MR Long 3 (SMA250 Bounce)"
   ],
-  "reason": "MR Long 3 (SMA250 Bounce): MR Long 3: bounce near SMA250, ext250=-0.5%; Momentum Short 1 (Breakdown): Mom Short 1: just below SMA250 (-0.5%), light short",
-  "ndx_close": 27528.26,
-  "ndx_vs_sma20_pct": 2.65,
-  "ndx_vs_sma250_pct": -0.51,
-  "rsi": 53.3,
+  "reason": "Momentum Long: Momentum: holding above SMA20, reduced size; MR Long 3 (SMA250 Bounce): MR Long 3: bounce near SMA250, ext250=0.7%",
+  "ndx_close": 27865.04,
+  "ndx_vs_sma20_pct": 3.59,
+  "ndx_vs_sma250_pct": 0.67,
+  "rsi": 55.7,
   "equity": NaN,
-  "action": "Light long TQQQ (10%)"
+  "action": "Light long TQQQ (22%)"
 }

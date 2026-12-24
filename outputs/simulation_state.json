@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T01:32:02.283451",
+  "last_updated": "2026-12-24T01:38:54.356919",
   "cash": 92433.00823340133,
   "starting_capital": 100000,
   "total_equity": NaN,
@@ -4685,6 +4685,25 @@
       "regime": "DOWNTREND",
       "active_strategies": "MR Long 3 (SMA250 Bounce), Momentum Short 1 (Breakdown)",
       "strategy_details": "MR Long 3 (SMA250 Bounce): MR Long 3: bounce near SMA250, ext250=-0.5%; Momentum Short 1 (Breakdown): Mom Short 1: just below SMA250 (-0.5%), light short"
+    },
+    {
+      "date": "2026-12-23",
+      "equity": NaN,
+      "cash": 92433.01,
+      "tqqq_value": NaN,
+      "sqqq_value": 0.0,
+      "tqqq_alloc": 22.5,
+      "sqqq_alloc": 0,
+      "cash_alloc": 77.5,
+      "ndx_close": 27865.04,
+      "sma20": 26899.22,
+      "sma250": 27679.2,
+      "ext_sma20": 3.59,
+      "ext_sma250": 0.67,
+      "rsi": 55.7,
+      "regime": "UPTREND",
+      "active_strategies": "Momentum Long, MR Long 3 (SMA250 Bounce)",
+      "strategy_details": "Momentum Long: Momentum: holding above SMA20, reduced size; MR Long 3 (SMA250 Bounce): MR Long 3: bounce near SMA250, ext250=0.7%"
     }
   ],
   "trade_log": [
@@ -7147,19 +7166,6 @@
     }
   ],
   "signal_log": [
-    {
-      "date": "2026-03-10",
-      "tqqq_weight": 0.195,
-      "sqqq_weight": 0,
-      "cash_weight": 0.805,
-      "regime": "STRONG UPTREND",
-      "ndx_close": 24956.47,
-      "ext_sma20": 0.11,
-      "ext_sma250": 7.13,
-      "rsi": 48.6,
-      "active_strategies": "Momentum Long, MR Long 1 (SMA20 Pullback)",
-      "strategy_details": "Momentum Long: Momentum: holding above SMA20, reduced size; MR Long 1 (SMA20 Pullback): MR Long 1: pullback to SMA20, ext=0.1%"
-    },
     {
       "date": "2026-03-11",
       "tqqq_weight": 0.195,
@@ -9746,6 +9752,19 @@
       "rsi": 53.3,
       "active_strategies": "MR Long 3 (SMA250 Bounce), Momentum Short 1 (Breakdown)",
       "strategy_details": "MR Long 3 (SMA250 Bounce): MR Long 3: bounce near SMA250, ext250=-0.5%; Momentum Short 1 (Breakdown): Mom Short 1: just below SMA250 (-0.5%), light short"
+    },
+    {
+      "date": "2026-12-23",
+      "tqqq_weight": 0.225,
+      "sqqq_weight": 0,
+      "cash_weight": 0.775,
+      "regime": "UPTREND",
+      "ndx_close": 27865.04,
+      "ext_sma20": 3.59,
+      "ext_sma250": 0.67,
+      "rsi": 55.7,
+      "active_strategies": "Momentum Long, MR Long 3 (SMA250 Bounce)",
+      "strategy_details": "Momentum Long: Momentum: holding above SMA20, reduced size; MR Long 3 (SMA250 Bounce): MR Long 3: bounce near SMA250, ext250=0.7%"
     }
   ],
   "regime_history": [
@@ -9922,6 +9941,12 @@
       "regime": "DOWNTREND",
       "ndx_close": 27528.26,
       "ext_sma250": -0.51
+    },
+    {
+      "date": "2026-12-23",
+      "regime": "UPTREND",
+      "ndx_close": 27865.04,
+      "ext_sma250": 0.67
     }
   ]
 }
